@@ -19919,6 +19919,30 @@
             "title": "Count Valid Suffix Sorts II",
             "slug": "count-valid-suffix-sorts-ii",
             "level": 3
+        },
+        {
+            "id": 4111,
+            "title": "Count Consistent Subarrays I",
+            "slug": "count-consistent-subarrays-i",
+            "level": 1
+        },
+        {
+            "id": 4112,
+            "title": "Maximize Score After Zeroing Subtrees",
+            "slug": "maximize-score-after-zeroing-subtrees",
+            "level": 2
+        },
+        {
+            "id": 4113,
+            "title": "Game of Divisible Sums",
+            "slug": "game-of-divisible-sums",
+            "level": 2
+        },
+        {
+            "id": 4114,
+            "title": "Count Consistent Subarrays II",
+            "slug": "count-consistent-subarrays-ii",
+            "level": 3
         }
     ]
 }
