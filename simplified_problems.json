@@ -19991,6 +19991,30 @@
             "title": "Minimum Cost to Delete Array",
             "slug": "minimum-cost-to-delete-array",
             "level": 3
+        },
+        {
+            "id": 4125,
+            "title": "Find the Mirror Exception",
+            "slug": "find-the-mirror-exception",
+            "level": 1
+        },
+        {
+            "id": 4126,
+            "title": "Count Valid K-Distance Strings",
+            "slug": "count-valid-k-distance-strings",
+            "level": 2
+        },
+        {
+            "id": 4127,
+            "title": "Maximum Billboard Revenue",
+            "slug": "maximum-billboard-revenue",
+            "level": 2
+        },
+        {
+            "id": 4128,
+            "title": "Weighted Range Sum Queries",
+            "slug": "weighted-range-sum-queries",
+            "level": 3
         }
     ]
 }
