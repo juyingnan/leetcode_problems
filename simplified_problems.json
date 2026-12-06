@@ -20015,6 +20015,54 @@
             "title": "Weighted Range Sum Queries",
             "slug": "weighted-range-sum-queries",
             "level": 3
+        },
+        {
+            "id": 4130,
+            "title": "Time Needed to Receive Candy",
+            "slug": "time-needed-to-receive-candy",
+            "level": 2
+        },
+        {
+            "id": 4131,
+            "title": "Decrypt the Message",
+            "slug": "decrypt-the-message",
+            "level": 2
+        },
+        {
+            "id": 4132,
+            "title": "Valid Prefix Sum Rearrangement",
+            "slug": "valid-prefix-sum-rearrangement",
+            "level": 2
+        },
+        {
+            "id": 4133,
+            "title": "Longest Mirror Subsequence",
+            "slug": "longest-mirror-subsequence",
+            "level": 3
+        },
+        {
+            "id": 4134,
+            "title": "K-Step Array Simulation",
+            "slug": "k-step-array-simulation",
+            "level": 1
+        },
+        {
+            "id": 4135,
+            "title": "Minimum Steps to Target Cell",
+            "slug": "minimum-steps-to-target-cell",
+            "level": 2
+        },
+        {
+            "id": 4136,
+            "title": "Minimum Operations to Make Array Palindromic",
+            "slug": "minimum-operations-to-make-array-palindromic",
+            "level": 2
+        },
+        {
+            "id": 4137,
+            "title": "Sort Array Using Prefix Reversals II",
+            "slug": "sort-array-using-prefix-reversals-ii",
+            "level": 3
         }
     ]
 }
